@@ -1,0 +1,8 @@
+:root {
+  color-scheme: light;
+}
+
+[data-theme='dark'] body {
+  background: #0f1020;
+  color: #f8f5ff;
+}

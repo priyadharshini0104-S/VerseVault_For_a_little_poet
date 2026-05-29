@@ -1,0 +1,1 @@
+export const MOODS = ['Dreamy', 'Romantic', 'Melancholy', 'Hopeful', 'Midnight'];
